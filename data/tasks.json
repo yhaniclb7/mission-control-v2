@@ -1,0 +1,38 @@
+[
+  {
+    "id": "task_1",
+    "title": "Design orchestration strategy",
+    "description": "Define squad coordination and fallback chain.",
+    "status": "todo",
+    "priority": "high",
+    "dueDate": "2026-02-16",
+    "assignedAgentId": "agent_alpha",
+    "reminder": "2026-02-15T09:00:00.000Z",
+    "createdAt": "2026-02-13T10:00:00.000Z",
+    "updatedAt": "2026-02-13T10:00:00.000Z"
+  },
+  {
+    "id": "task_2",
+    "title": "Implement session watchdog",
+    "description": "Auto-restart failed sessions and emit alerts.",
+    "status": "in_progress",
+    "priority": "critical",
+    "dueDate": "2026-02-14",
+    "assignedAgentId": "agent_beta",
+    "reminder": "2026-02-14T15:00:00.000Z",
+    "createdAt": "2026-02-12T11:20:00.000Z",
+    "updatedAt": "2026-02-14T11:20:00.000Z"
+  },
+  {
+    "id": "task_3",
+    "title": "Rotate stale API tokens",
+    "description": "Refresh integration credentials for all envs.",
+    "status": "done",
+    "priority": "medium",
+    "dueDate": "2026-02-13",
+    "assignedAgentId": "agent_gamma",
+    "reminder": "2026-02-13T08:00:00.000Z",
+    "createdAt": "2026-02-11T07:00:00.000Z",
+    "updatedAt": "2026-02-13T18:10:00.000Z"
+  }
+]

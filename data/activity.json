@@ -1,0 +1,23 @@
+[
+  {
+    "id": "evt_1",
+    "type": "system",
+    "message": "Mission Control initialized",
+    "timestamp": "2026-02-14T08:00:00.000Z",
+    "meta": { "source": "bootstrap" }
+  },
+  {
+    "id": "evt_2",
+    "type": "session",
+    "message": "Session sess_100 resumed",
+    "timestamp": "2026-02-14T10:00:00.000Z",
+    "meta": { "sessionId": "sess_100" }
+  },
+  {
+    "id": "evt_3",
+    "type": "task",
+    "message": "Task moved to In Progress: Implement session watchdog",
+    "timestamp": "2026-02-14T11:20:00.000Z",
+    "meta": { "taskId": "task_2" }
+  }
+]

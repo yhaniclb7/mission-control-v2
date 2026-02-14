@@ -1,0 +1,27 @@
+[
+  {
+    "id": "sess_100",
+    "agentId": "agent_beta",
+    "taskId": "task_2",
+    "status": "running",
+    "startedAt": "2026-02-14T10:00:00.000Z",
+    "lastHeartbeat": "2026-02-14T14:40:00.000Z",
+    "logs": [
+      "[2026-02-14T10:00:00.000Z] Session created",
+      "[2026-02-14T12:15:00.000Z] Pulled latest task context",
+      "[2026-02-14T14:10:00.000Z] Running watchdog recovery tests"
+    ]
+  },
+  {
+    "id": "sess_099",
+    "agentId": "agent_alpha",
+    "taskId": "task_1",
+    "status": "idle",
+    "startedAt": "2026-02-14T08:30:00.000Z",
+    "lastHeartbeat": "2026-02-14T11:15:00.000Z",
+    "logs": [
+      "[2026-02-14T08:30:00.000Z] Session created",
+      "[2026-02-14T09:10:00.000Z] Generated squad proposal"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "project": "mission-control-v2",
+  "integration": {
+    "apiBase": "http://localhost:8787",
+    "wsBase": "ws://localhost:8790",
+    "eventMode": "now"
+  },
+  "agents": {
+    "source": "data/agents.json",
+    "sessions": "data/sessions.json",
+    "tasks": "data/tasks.json",
+    "cronJobs": "data/cron-jobs.json"
+  }
+}
